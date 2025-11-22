@@ -1,0 +1,7 @@
+{
+  "httpMethod": "POST",
+  "body": "{\"title\": \"Test\", \"content\": \"This is a test\"}",
+  "pathParameters": {
+    "noteId": "EXAMPLE-ID"
+  }
+}
